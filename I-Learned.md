@@ -13,7 +13,7 @@
     - [여러가지 DB 접근 기술에 대한 정리](https://skyblue300a.tistory.com/7)
     - 일단 h2 + jdbc 사용해보기
 - [application.properties에 직접 secret 데이터 사용하지 않고 환경변수 사용하기](http://application.properties)
-    - [https://www.baeldung.com/spring-boot-properties-env-variables](https://www.baeldung.com/spring-boot-properties-env-variables)
+    - [baeldung spring-boot-properties-env-variables](https://www.baeldung.com/spring-boot-properties-env-variables)
     - [.env 파일에 환경변수 설정](https://www.baeldung.com/spring-boot-properties-env-variables)
 - h2 사용시 로컬 모드, 서버 모드 설정 차이
     - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
