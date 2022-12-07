@@ -18,4 +18,4 @@
 - h2
     - h2 사용시 로컬 모드, 서버 모드 설정 차이
         - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
-    - [baeldung h2](https://www.baeldung.com/spring-boot-h2-database)
+    - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
