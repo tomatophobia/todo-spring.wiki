@@ -1,0 +1,21 @@
+- IntelliJ에서 Spring Initializr 사용
+    - 적당히 h2, postgresql, jpa, lombok, spring-web 등 대충 설치
+- [https://dev-overload.tistory.com/25](https://dev-overload.tistory.com/25)
+    - Thymeleaf 적용 블로그 글
+- [https://bamdule.tistory.com/33](https://bamdule.tistory.com/33)
+    - 여기가 thymeleaf layout 사용 정리가 잘되어 있음
+    - th:fragment ↔ th:replace, layout:fragment 가 살짝 역할이 달라서 헷갈리지만 얼추 알 것 같기는 함
+    - 보고 따라했는데 적용이 안됨
+        - 처음에는 th:replace가 안되는 줄 알았음
+        - 근데 실험을 거치다보니 layout이 안된다는 것을 깨달음
+        - 알고보니 layout dialect(방언)을 사용하려면 라이브러리 다운을 받아야 하는 거였음.
+        - graddle에 `implementation 'nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect'` 추가하니까 해결!!
+        - 근데 layout이 결국 편의성을 위한 dialect(=방언)라는 것을 깨닫고 공식 문서에서 사용하는 th만 사용하기로 결정
+- 그냥 jdbc → Spring JDBC Template , MyBatis 로 바꿔보기
+    - [https://skyblue300a.tistory.com/7](https://skyblue300a.tistory.com/7) ⇒ 여러가지 DB 접근 기술에 대한 정리가 깔끔하게 되어있다
+    - 일단 h2 + jdbc 사용해보기
+- [[application.properties](http://application.properties/)](http://application.properties) 에 직접 secret 데이터 사용하지 않고 환경변수 사용하기
+    - [https://www.baeldung.com/spring-boot-properties-env-variables](https://www.baeldung.com/spring-boot-properties-env-variables)
+    - .env 파일에 환경변수 설정하면 되는 듯 [https://www.baeldung.com/spring-boot-properties-env-variables](https://www.baeldung.com/spring-boot-properties-env-variables)
+- h2 사용시 로컬 모드, 서버 모드 설정 차이
+    - [[https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
