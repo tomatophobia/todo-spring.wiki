@@ -17,8 +17,11 @@
   - [.env 파일에 환경변수 설정](https://www.baeldung.com/spring-boot-properties-env-variables)
 - jdbc
   - [jdbc, connection pool에 대한 좋은 설명](https://steady-coding.tistory.com/564)
-    - Spring boot에서는 Hikari CP가 기본으로 사용된다고 한다. 
+    - Spring boot에서는 Hikari CP가 기본으로 사용된다고 한다.
 - h2
   - h2 사용시 로컬 모드, 서버 모드 설정 차이
     - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
   - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
+- Spring JdbcTemplate
+  - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함
+  - [자동 생성되는 키 가져오는 방법](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
