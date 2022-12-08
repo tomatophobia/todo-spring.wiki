@@ -22,10 +22,10 @@
   - h2 사용시 로컬 모드, 서버 모드 설정 차이
     - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
   - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
+  - `resources/schema.sql` 자동으로 실행해줌 => h2가 아닐 때는?
 - Spring JdbcTemplate
   - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함
   - 자동 생성 키
-  - [잘 정리한 블로그](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc)
   - [공식문서 방법 - PreparedStatementCreator](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
   - [공식문서 방법 - SimpleJdbcInsert](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc-insert-2)
   
