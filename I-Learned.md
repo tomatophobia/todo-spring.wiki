@@ -11,11 +11,13 @@
     - 근데 layout이 결국 편의성을 위한 dialect(=방언)라는 것을 깨닫고 공식 문서에서 사용하는 th만 사용하기로 결정
 - 그냥 jdbc → Spring JDBC Template , MyBatis 로 바꿔보기
   - [여러가지 DB 접근 기술에 대한 정리](https://skyblue300a.tistory.com/7)
-  - 일단 h2 + jdbc 사용해보기
   - [baeldung jdbc template](https://www.baeldung.com/spring-jdbc-jdbctemplate)
 - [application.properties에 직접 secret 데이터 사용하지 않고 환경변수 사용하기](http://application.properties)
   - [baeldung spring-boot-properties-env-variables](https://www.baeldung.com/spring-boot-properties-env-variables)
   - [.env 파일에 환경변수 설정](https://www.baeldung.com/spring-boot-properties-env-variables)
+- jdbc
+  - [jdbc, connection pool에 대한 좋은 설명](https://steady-coding.tistory.com/564)
+    - Spring boot에서는 Hikari CP가 기본으로 사용된다고 한다. 
 - h2
   - h2 사용시 로컬 모드, 서버 모드 설정 차이
     - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
