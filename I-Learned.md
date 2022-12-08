@@ -24,4 +24,8 @@
   - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
 - Spring JdbcTemplate
   - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함
-  - [자동 생성되는 키 가져오는 방법](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
+  - 자동 생성 키
+  - [잘 정리한 블로그](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc)
+  - [공식문서 방법 - PreparedStatementCreator](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
+  - [공식문서 방법 - SimpleJdbcInsert](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc-insert-2)
+  
