@@ -29,5 +29,6 @@
   - [공식문서 방법 - PreparedStatementCreator](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
   - [공식문서 방법 - SimpleJdbcInsert](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc-insert-2)
 - Sprint Live Reload
-  - [정리 잘된 블로그](https://m.blog.naver.com/spring1a/221757269099)
+  - [제일 정리 잘된 블로그](https://freedeveloper.tistory.com/484)
+  - [흥미로운 삽질 블로그](https://m.blog.naver.com/spring1a/221757269099)
   - [Thymeleaf 관련 설정](https://always-develop.tistory.com/53)
