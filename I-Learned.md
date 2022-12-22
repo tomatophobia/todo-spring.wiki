@@ -32,3 +32,5 @@
   - [제일 정리 잘된 블로그](https://freedeveloper.tistory.com/484)
   - [흥미로운 삽질 블로그](https://m.blog.naver.com/spring1a/221757269099)
   - [Thymeleaf 관련 설정](https://always-develop.tistory.com/53)
+- Thymeleaf List<Todo>를 뷰로 전달하는 법
+  - [baeldung 블로그 글](https://www.baeldung.com/thymeleaf-list), 근데 기본적으로 옛날에서 크게 바뀐 것은 없다.
