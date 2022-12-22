@@ -2,7 +2,7 @@
   - 적당히 h2, postgresql, jpa, lombok, spring-web 등 대충 설치
 - [Thymeleaf 적용 블로그 글](https://dev-overload.tistory.com/25)
 - [thymeleaf layout 사용 정리가 잘되어 있음](https://bamdule.tistory.com/33)
-  - th:fragment ↔ th:replace, layout:fragment 가 살짝 역할이 달라서 헷갈리지만 얼추 알 것 같기는 함
+  - th:fragment w/ th:replace, layout:fragment 가 살짝 역할이 달라서 헷갈리지만 얼추 알 것 같기는 함
   - 보고 따라했는데 적용이 안됨
     - 처음에는 th:replace가 안되는 줄 알았음
     - 근데 실험을 거치다보니 layout이 안된다는 것을 깨달음
