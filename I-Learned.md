@@ -23,6 +23,7 @@
     - [https://velog.io/@maigumi/Spring-Boot와-H2-연동하기](https://velog.io/@maigumi/Spring-Boot%EC%99%80-H2-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
   - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
   - `resources/schema.sql` 자동으로 실행해줌 => h2가 아닐 때는?
+  - [존재하지 않는 경우 생성 있으면 업데이트 하는 법](http://www.h2database.com/html/commands.html#merge_into)
 - Spring JdbcTemplate
   - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함
   - 자동 생성 키
