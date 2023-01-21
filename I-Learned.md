@@ -24,8 +24,9 @@
   - [baeldung h2 설정](https://www.baeldung.com/spring-boot-h2-database)
   - `resources/schema.sql` 자동으로 실행해줌 => h2가 아닐 때는?
   - [존재하지 않는 경우 생성 있으면 업데이트 하는 법](http://www.h2database.com/html/commands.html#merge_into)
+  - [PostgreSQL mode](http://www.h2database.com/html/features.html#compatibility)가 있기는 한데 모든 문법이 다 지원되는 것은 아니고 일부만 사용 가능하다.
 - Spring JdbcTemplate
-  - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함
+  - Spring boot에서는 자동으로 datasource bean 등록을 완료해준다고 함.
   - 자동 생성 키
   - [공식문서 방법 - PreparedStatementCreator](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-auto-generated-keys)
   - [공식문서 방법 - SimpleJdbcInsert](https://docs.spring.io/spring-framework/docs/current/reference/html/data-access.html#jdbc-simple-jdbc-insert-2)
