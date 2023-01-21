@@ -36,3 +36,5 @@
   - [Thymeleaf 관련 설정](https://always-develop.tistory.com/53)
 - Thymeleaf List<Todo>를 뷰로 전달하는 법
   - [baeldung 블로그 글](https://www.baeldung.com/thymeleaf-list), 근데 기본적으로 옛날에서 크게 바뀐 것은 없다.
+- JQuery
+  - [$.ajax contentType vs dataType](https://velog.io/@cksdnr066/Ajax-요청에서-dataType-과-contentType은-뭐가-다른걸까)
